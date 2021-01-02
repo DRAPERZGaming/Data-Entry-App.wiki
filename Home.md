@@ -4,5 +4,5 @@ Data Entry App is an app where you can store your data and can access them anyti
 ## Versions: -
 This app is only supported to WindowsOS and will be updating for macOS also. This cannot run on any Android or iOS device.
 ## Origin: -
-* Developer: - DRAPERZGaming (Abhinav Verma)
+* Developer: - DRAPERZGaming ([Abhinav Verma](https://github.com/DRAPERZGaming))
 * Country: - India
